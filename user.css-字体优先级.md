@@ -1,27 +1,59 @@
 [<kbd>`简体中文`</kbd>](https://github.com/francis-zhao/user.css/wiki/user.css-全局字体优先级 "user.css 全局字体优先级")
-[<kbd>English</kbd>](https://github.com/francis-zhao/user.css/blob/master/README.EN.md "user.css Global Font Priority")
+[<kbd>English</kbd>](https://github.com/francis-zhao/user.css/wiki/user.css-Global-Font-Priority "user.css Global Font Priority")
 
-# 索引
+<h1 id="index">索引</h1>
 
-1. [全局思源黑体](#全局思源黑体)
-    - [中文、简体中文 (中国)、简体中文 (新加坡)](#中文简体中文-中国简体中文-新加坡)
-    - [繁体中文 (台湾)](#繁体中文-台湾)
-    - [繁体中文 (香港)、繁体中文 (澳门)](#繁体中文-香港繁体中文-澳门)
-    - [拉丁字母、西里尔字母、希腊字母](#拉丁字母西里尔字母希腊字母)
-    - [阿拉伯字母、希伯来字母、泰文](#阿拉伯字母希伯来字母泰文)
+1. [全局思源黑体](#adobe_fonts)
+    1. [通用](#adobe_fonts_uni)
+    2. [中文、简体中文 (中国)、简体中文 (新加坡)](#adobe_fonts_sc)
+    3. [繁体中文 (台湾)](#adobe_fonts_tc)
+    4. [繁体中文 (香港)、繁体中文 (澳门)](#adobe_fonts_hc)
+    5. [日语](#adobe_fonts_j)
+    6. [韩国语 (朝鲜语)](#adobe_fonts_k)
+    7. [拉丁字母、西里尔字母、希腊字母、越南语](#adobe_fonts_lcgv)
+    8. [阿拉伯字母、希伯来字母、泰文](#adobe_fonts_aht)
 
-2. [全局微软雅黑](#全局微软雅黑)
-    - [中文、简体中文 (中国)、简体中文 (新加坡)](#中文简体中文-中国简体中文-新加坡)
-    - [繁体中文 (台湾)](#繁体中文-台湾)
-    - [繁体中文 (香港)、繁体中文 (澳门)](#繁体中文-香港繁体中文-澳门)
-    - [拉丁字母、西里尔字母、希腊字母、阿拉伯字母、希伯来字母](#拉丁字母西里尔字母希腊字母阿拉伯字母希伯来字母)
-    - [泰文](#泰文)
+2. [全局微软雅黑](#msft_fonts)
+    1. [通用](#msft_fonts_uni)
+    2. [中文、简体中文 (中国)、简体中文 (新加坡)](#msft_fonts_sc)
+    3. [繁体中文 (台湾)](#msft_fonts_tc)
+    4. [繁体中文 (香港)、繁体中文 (澳门)](#msft_fonts_hc)
+    5. [日语](#msft_fonts_j)
+    6. [韩国语 (朝鲜语)](#msft_fonts_k)
+    7. [拉丁字母、西里尔字母、希腊字母](#msft_fonts_lcg)
+    8. [阿拉伯字母、希伯来字母、泰文、越南语](#msft_fonts_ahtv)
 
-----
+---
 
-# 全局思源黑体
+<h1 id="adobe_fonts">全局思源黑体</h1>
 
-## 中文、简体中文 (中国)、简体中文 (新加坡)
+<h2 id="adobe_fonts_uni">通用</h2>
+
+```css
+/* 无衬线字体 */
+font-family: "思源黑体",
+             "Noto Sans CJK SC",
+             -apple-system,
+             BlinkMacSystemFont,
+             system-ui,
+             "Apple Color Emoji",
+             "Segoe UI Emoji",
+             "Noto Color Emoji",
+             sans-serif;
+
+/* 等宽字体 */
+font-family: "思源等宽",
+             "Noto Sans Mono CJK SC",
+             "Source Code Pro",
+             "思源黑体",
+             "Noto Sans CJK SC",
+             "Apple Color Emoji",
+             "Segoe UI Emoji",
+             "Noto Color Emoji",
+             monospace;
+```
+
+<h2 id="adobe_fonts_sc">中文、简体中文 (中国)、简体中文 (新加坡)</h2>
 
 ```css
 /* 无衬线字体 */
@@ -58,7 +90,7 @@ font-family: "思源等宽",
              monospace;
 ```
 
-## 繁体中文 (台湾)
+<h2 id="adobe_fonts_tc">繁体中文 (台湾)</h2>
 
 ```css
 /* 无衬线字体 */
@@ -92,7 +124,7 @@ font-family: "思源等寬",
              monospace;
 ```
 
-## 繁体中文 (香港)、繁体中文 (澳门)
+<h2 id="adobe_fonts_hc">繁体中文 (香港)、繁体中文 (澳门)</h2>
 
 ```css
 /* 无衬线字体 */
@@ -140,7 +172,7 @@ font-family: "思源等寬 香港",
              monospace;
 ```
 
-## 日语
+<h2 id="adobe_fonts_j">日语</h2>
 
 ```css
 /* 无衬线字体 */
@@ -174,7 +206,7 @@ font-family: "源ノ等幅",
              monospace;
 ```
 
-## 韩国语 (朝鲜语)
+<h2 id="adobe_fonts_k">韩国语 (朝鲜语)</h2>
 
 ```css
 /* 无衬线字体 */
@@ -208,10 +240,55 @@ font-family: "본모노",
              monospace;
 ```
 
-## 拉丁字母、西里尔字母、希腊字母
-> 已适配英语、德语、荷兰语、瑞典语、挪威语、丹麦语、冰岛语、法语、意大利语、西班牙语、葡萄牙语、罗马尼亚语、立陶宛语、拉脱维亚语、俄语、白俄罗斯语、乌克兰语、波兰语、捷克语、斯洛伐克语、保加利亚语、斯洛文尼亚语、塞尔维亚语、克罗地亚语、波斯尼亚语、希腊语、土耳其语、芬兰语、爱沙尼亚语、匈牙利语、越南语、印度尼西亚语、马来语。
+<h2 id="adobe_fonts_lcgv">拉丁字母、西里尔字母、希腊字母、越南语</h2>
+> 已适配英语、德语、荷兰语、瑞典语、挪威语、丹麦语、冰岛语、法语、意大利语、西班牙语、葡萄牙语、罗马尼亚语、立陶宛语、拉脱维亚语、俄语、白俄罗斯语、乌克兰语、波兰语、捷克语、斯洛伐克语、保加利亚语、斯洛文尼亚语、塞尔维亚语、克罗地亚语、波斯尼亚语、希腊语、芬兰语、爱沙尼亚语、匈牙利语、土耳其语、越南语、印度尼西亚语、马来语。
 
-## 阿拉伯字母、希伯来字母、泰文
-> 已适配阿拉伯语、希伯来语、泰语
+```css
+/* 无衬线字体 */
+font-family: "Source Sans 3",
+             "Source Sans Pro",
+             "Apple Color Emoji",
+             "Segoe UI Emoji",
+             "Noto Color Emoji",
+             sans-serif;
 
+/* 等宽字体 */
+font-family: "Source Code Pro",
+             "Apple Color Emoji",
+             "Segoe UI Emoji",
+             "Noto Color Emoji",
+             monospace;
+```
 
+<h2 id="adobe_fonts_aht">阿拉伯字母、希伯来字母、泰文</h2>
+> 已适配阿拉伯语、希伯来语、泰语。
+
+```css
+/* 无衬线字体 */
+font-family: -apple-system,
+             BlinkMacSystemFont,
+             system-ui,
+             "Apple Color Emoji",
+             "Segoe UI Emoji",
+             "Noto Color Emoji",
+             sans-serif;
+
+/* 等宽字体 */
+font-family: "Source Code Pro",
+             "Apple Color Emoji",
+             "Segoe UI Emoji",
+             "Noto Color Emoji",
+             monospace;
+```
+
+---
+
+<h1 id="msft_fonts">全局微软雅黑</h1>
+
+<h2 id="msft_fonts_uni">通用</h2>
+
+<h2 id="msft_fonts_lcg">拉丁字母、西里尔字母、希腊字母</h2>
+> 已适配英语、德语、荷兰语、瑞典语、挪威语、丹麦语、冰岛语、法语、意大利语、西班牙语、葡萄牙语、罗马尼亚语、立陶宛语、拉脱维亚语、俄语、白俄罗斯语、乌克兰语、波兰语、捷克语、斯洛伐克语、保加利亚语、斯洛文尼亚语、塞尔维亚语、克罗地亚语、波斯尼亚语、希腊语、芬兰语、爱沙尼亚语、匈牙利语、土耳其语、印度尼西亚语、马来语。
+
+<h2 id="msft_fonts_ahtv">阿拉伯字母、希伯来字母、泰文、越南语</h2>
+> 已适配阿拉伯语、希伯来语、泰语、越南语。
