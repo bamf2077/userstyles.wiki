@@ -1,5 +1,5 @@
-[<kbd>简体中文</kbd>](https://github.com/francis-zhao/user.css/wiki/user.css-全局字体优先级 "user.css 全局字体优先级")
-[<kbd>`English`</kbd>](https://github.com/francis-zhao/user.css/wiki/user.css-Global-Font-Priority "user.css Global Font Priority")
+[<kbd>简体中文</kbd>](https://github.com/francis-zhao/user.css/wiki/全局字体优先级 "全局字体优先级")
+[<kbd>`English`</kbd>](https://github.com/francis-zhao/user.css/wiki/Priority-of-global-fonts "Priority of global fonts")
 
 <h1 id="index">Index</h1>
 
