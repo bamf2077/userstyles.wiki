@@ -1,4 +1,4 @@
-[<kbd>`简体中文`</kbd>](https://github.com/francis-zhao/user.css#readme "user.css 全局字体优先级")
+[<kbd>`简体中文`</kbd>](https://github.com/francis-zhao/user.css/wiki/user.css-全局字体优先级 "user.css 全局字体优先级")
 [<kbd>English</kbd>](https://github.com/francis-zhao/user.css/blob/master/README.EN.md "user.css Global Font Priority")
 
 # 索引
