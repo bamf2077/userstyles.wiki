@@ -1,5 +1,5 @@
 [<kbd>简体中文</kbd>](https://github.com/francis-zhao/user.css/wiki/字体清单 "字体清单")
-[<kbd>`English`</kbd>](https://github.com/francis-zhao/user.css/wiki/Font-lists "Font lists")
+[<kbd>**`* English *`**</kbd>](https://github.com/francis-zhao/user.css/wiki/Font-lists "Font lists")
 
 <h1 id="index">Index</h1>
 
